@@ -33,7 +33,7 @@ Need to implement generic tool from [simple-payments.helpers.Flask](https://gith
 * Provides permission concept
 * Should support idea of tree style groups ("provides role 'aalto.cs.letech'")
 
-Flask-Lti-Login
+[Flask-Lti-Login](https://github.com/JohnDing1995/flask-lti-login)
 
 * [PyLTI](https://github.com/mitodl/pylti), maybe could be used for LTI related parts
 * Flask-Login for user authentication integration
